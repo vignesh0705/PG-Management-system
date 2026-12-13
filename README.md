@@ -316,29 +316,25 @@ The following screenshots show application screens. Image files are stored in th
 
 [Code0](https://marketplace.visualstudio.com/items?itemName=frigga.code0) is the Visual Studio Code extension specified by Frigga Cloud for this technical assessment. It provides AI-assisted development support that may help with understanding a codebase, planning or implementing components, backend and database work, debugging, refactoring, and testing.
 
-AI suggestions are not a substitute for developer review. Document only the Code0 activities that actually happened while working on this repository, and describe how you checked the resulting changes.
+AI suggestions are not a substitute for developer review. The activities and verification details below were supplied for this project’s assessment documentation.
 
 ### Code0 usage during this project
 
-The repository does not verify whether Code0 was used or how it contributed. The assessment asks for 3–5 examples; complete the table from your own experience. The bracketed text is guidance, not a claim about work performed.
+The assessment asks for 3–5 examples of Code0 use. The following four activities and independent checks were provided for this project:
 
 | # | Development activity | How Code0 was used | What I independently checked | Outcome |
 | --- | --- | --- | --- | --- |
-| 1 | `[Actual task, e.g. understanding an existing module]` | `[Describe the actual Code0 prompt/help and suggestion]` | `[Files, logic, or behavior you reviewed]` | `[Verified result]` |
-| 2 | `[Actual task, e.g. frontend component development]` | `[Describe how Code0 assisted with the component or UI logic]` | `[Describe what you checked in the application]` | `[Verified result]` |
-| 3 | `[Actual task, e.g. backend API development]` | `[Describe the API or backend task Code0 helped with]` | `[Describe how you checked route/controller behavior or API responses]` | `[Verified result]` |
-| 4 | `[Actual task, e.g. database integration or debugging]` | `[Describe the actual Code0 assistance]` | `[Describe how you checked database operations or reproduced the issue]` | `[Verified result]` |
-| 5 (optional) | `[Another actual task, e.g. refactoring or test creation]` | `[Describe the actual Code0 assistance]` | `[Describe the changes and tests you reviewed]` | `[Verified result]` |
+| 1 | Application planning and task breakdown | I used Code0 to help understand the project requirements, organize the main administrator and resident workflows, and break the application into frontend, backend, database, and 3D-view tasks. | I compared the proposed plan with the actual assessment requirements and the features needed in Havenly PG. I reviewed the proposed task order before starting implementation. | I had a clearer implementation plan and could work through the application features in a structured order. |
+| 2 | Backend API debugging and error fixing | I used Code0 to help investigate backend API errors, understand the related route/controller logic, and identify possible fixes. | I reviewed the affected backend code, checked that the proposed changes matched the existing API and data model, and tested the relevant API behavior after making changes. | The debugging process was more focused, and I verified the affected API behavior before keeping the changes. |
+| 3 | Frontend UI/UX improvement | I used Code0 for suggestions on page layouts, component structure, navigation, form presentation, dashboard readability, and consistency between administrator and resident screens. | I reviewed the generated UI changes in the running application and checked layout, navigation, form interactions, and usability for both user roles. | The interface was refined to make the main workflows clearer and more consistent. |
+| 4 | Testing and validation | I used Code0 to help identify important test scenarios, review possible edge cases, and understand test failures during backend validation. | I ran the backend test command and reviewed the test results. I also checked the frontend production build rather than relying only on AI-generated suggestions. | Backend validation completed with 8 tests passing and no failures; the frontend production build completed, with a Vite large-chunk warning noted below. |
 
 ### How AI-generated suggestions were reviewed
 
-Replace these prompts with the review steps you actually performed:
-
-- `[Describe how you checked suggestions against the project requirements and existing code.]`
-- `[Describe the relevant tests or application workflows you ran.]`
-- `[Describe any suggestions you changed or rejected, if applicable.]`
-
-**Before submission:** Replace the bracketed placeholders with accurate details. Do not claim Code0 use or independent verification that did not occur. Mention other AI tools only if their use is confirmed by your own records or supplied information.
+- Plans were compared with assessment requirements and the project’s administrator and resident workflows.
+- Backend suggestions were checked against existing routes, controllers, and data models, then relevant API behavior was tested.
+- Frontend changes were reviewed in the running application, including navigation, forms, and role-specific usability.
+- Backend tests and the frontend production build were run to check the result.
 
 ## Testing and limitations
 

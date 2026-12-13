@@ -308,7 +308,7 @@ The following screenshots show application screens. Image files are stored in th
 
 ![Resident dashboard](./screenshots/resident-dashboard.png)
 
-**Demo video:** [Replace this placeholder with a hosted demonstration link](https://example.com/replace-with-demo-video)
+**Demo video:** [Watch the Havenly PG demo](https://drive.google.com/file/d/1OS1fpdp7roNRUcWL9ZawanqbIF3dUgYG/view?usp=sharing)
 
 ## AI development experience — Code0
 

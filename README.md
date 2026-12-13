@@ -240,6 +240,15 @@ Set a unique, strong `JWT_SECRET`, administrator name/email/password, a valid `M
 
 The frontend reads optional `VITE_API_URL`; if it is unset, it uses `/api`. The Vite development server proxies `/api` to `http://127.0.0.1:5000`.
 
+### Local development login details
+
+Working passwords are intentionally not published in this README. Use these placeholders to identify the local credentials:
+
+- **Admin Portal (`/admin/login`):** `[ADMIN_EMAIL from backend/.env]` / `[ADMIN_PASSWORD from backend/.env]`
+- **Customer Portal (`/customer/login`):** `[seeded resident email or username]` / `[local seed password — keep private]`
+
+Use private values for local development and never commit `.env` files or publish shared seed passwords. Before sharing the project, replace any development credentials with unique values.
+
 ### Install dependencies and start the backend
 
 Ensure MongoDB is running and open a terminal at the repository root:
@@ -279,40 +288,57 @@ Open `http://localhost:5173` in a browser. Keep both development servers running
 
 ## Screenshots and demo
 
-No screenshot or demo video assets are currently present in the repository. Replace the image placeholders with genuine screenshots saved at the indicated relative paths.
+The following screenshots show application screens. Image files are stored in the repository's `screenshots/` folder.
 
 ### Landing portal
 
-![Landing portal screenshot placeholder — add the image at ./screenshots/landing-portal.png](./screenshots/landing-portal.png)
+![Havenly PG landing portal](./screenshots/landing-portal.png)
 
 ### Administrator dashboard
 
-![Administrator dashboard screenshot placeholder — add the image at ./screenshots/admin-dashboard.png](./screenshots/admin-dashboard.png)
+![Administrator dashboard](./screenshots/admin-dashboard.png)
 
 ### Room and 3D building views
 
-![Room management screenshot placeholder — add the image at ./screenshots/room-management.png](./screenshots/room-management.png)
+![Room management](./screenshots/room-management.png)
 
-![3D building screenshot placeholder — add the image at ./screenshots/building-3d.png](./screenshots/building-3d.png)
+![Interactive 3D building view](./screenshots/building-3d.png)
 
 ### Resident portal
 
-![Resident dashboard screenshot placeholder — add the image at ./screenshots/resident-dashboard.png](./screenshots/resident-dashboard.png)
+![Resident dashboard](./screenshots/resident-dashboard.png)
 
 **Demo video:** [Replace this placeholder with a hosted demonstration link](https://example.com/replace-with-demo-video)
 
-## AI development experience
+## AI development experience — Code0
 
-The repository does not establish whether Code0 was used or how it contributed. Complete this section with accurate details from your own development experience; do not leave placeholder text in a submitted assessment.
+### About Code0
 
-| # | Development activity | How Code0 assisted | Independent verification | Final outcome |
+[Code0](https://marketplace.visualstudio.com/items?itemName=frigga.code0) is the Visual Studio Code extension specified by Frigga Cloud for this technical assessment. It provides AI-assisted development support that may help with understanding a codebase, planning or implementing components, backend and database work, debugging, refactoring, and testing.
+
+AI suggestions are not a substitute for developer review. Document only the Code0 activities that actually happened while working on this repository, and describe how you checked the resulting changes.
+
+### Code0 usage during this project
+
+The repository does not verify whether Code0 was used or how it contributed. The assessment asks for 3–5 examples; complete the table from your own experience. The bracketed text is guidance, not a claim about work performed.
+
+| # | Development activity | How Code0 was used | What I independently checked | Outcome |
 | --- | --- | --- | --- | --- |
-| 1 | `[Add actual activity]` | `[Describe actual Code0 assistance, or state "Not used"]` | `[Describe checks you personally performed]` | `[Record the actual result]` |
-| 2 | `[Add actual activity]` | `[Describe actual Code0 assistance, or state "Not used"]` | `[Describe checks you personally performed]` | `[Record the actual result]` |
-| 3 | `[Add actual activity]` | `[Describe actual Code0 assistance, or state "Not used"]` | `[Describe checks you personally performed]` | `[Record the actual result]` |
-| 4 | `[Add actual activity]` | `[Describe actual Code0 assistance, or state "Not used"]` | `[Describe checks you personally performed]` | `[Record the actual result]` |
+| 1 | `[Actual task, e.g. understanding an existing module]` | `[Describe the actual Code0 prompt/help and suggestion]` | `[Files, logic, or behavior you reviewed]` | `[Verified result]` |
+| 2 | `[Actual task, e.g. frontend component development]` | `[Describe how Code0 assisted with the component or UI logic]` | `[Describe what you checked in the application]` | `[Verified result]` |
+| 3 | `[Actual task, e.g. backend API development]` | `[Describe the API or backend task Code0 helped with]` | `[Describe how you checked route/controller behavior or API responses]` | `[Verified result]` |
+| 4 | `[Actual task, e.g. database integration or debugging]` | `[Describe the actual Code0 assistance]` | `[Describe how you checked database operations or reproduced the issue]` | `[Verified result]` |
+| 5 (optional) | `[Another actual task, e.g. refactoring or test creation]` | `[Describe the actual Code0 assistance]` | `[Describe the changes and tests you reviewed]` | `[Verified result]` |
 
-No other AI development tool usage is documented because the repository provides no evidence of it.
+### How AI-generated suggestions were reviewed
+
+Replace these prompts with the review steps you actually performed:
+
+- `[Describe how you checked suggestions against the project requirements and existing code.]`
+- `[Describe the relevant tests or application workflows you ran.]`
+- `[Describe any suggestions you changed or rejected, if applicable.]`
+
+**Before submission:** Replace the bracketed placeholders with accurate details. Do not claim Code0 use or independent verification that did not occur. Mention other AI tools only if their use is confirmed by your own records or supplied information.
 
 ## Testing and limitations
 
@@ -360,6 +386,6 @@ The frontend package provides a production build command; it does not define a f
 
 Complete these fields before submission:
 
-- **Developer:** `[Your name]`
-- **Email:** `[Your contact email]`
-- **GitHub:** `[Your GitHub profile URL]`
+- **Developer:** `[Vigneshvar pandi]`
+- **Email:** `[vigneshvarpandi@gmail.com]`
+- **GitHub:** `[https://github.com/vignesh0705]`
